@@ -97,10 +97,10 @@ Development state:
 
 ### Database
 
-* [Class\_SQLiteDB](https://github.com/AHK-just-me/Class_SQLiteDB) ⭐ 110 | 🐛 3 | 🌐 AutoHotkey | 📅 2022-10-03 - by just Me - AHK SQLite API wrapper class. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?t=1064).
+* [Class\_SQLiteDB](https://github.com/AHK-just-me/Class_SQLiteDB) ⭐ 109 | 🐛 3 | 🌐 AutoHotkey | 📅 2022-10-03 - by just Me - AHK SQLite API wrapper class. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?t=1064).
 * [ahkDBA](https://github.com/IsNull/ahkDBA) ⭐ 50 | 🐛 4 | 🌐 AutoHotkey | 📅 2021-09-21 - by IsNull - An OOP-SQL database access framework. Forum thread: [link](https://autohotkey.com/board/topic/71179).
 * [AHKDb](https://github.com/AHKDb/AHKDb) ⭐ 31 | 🐛 1 | 🌐 AutoHotkey | 📅 2020-04-04 - by AHKDb - A database library for tab-separated data.
-* [Leya - MySQL API](https://github.com/kevgk/Leya) ⭐ 18 | 🐛 3 | 🌐 PHP | 📅 2020-04-30 - by kevgk - Work with MySQL databases in autohotkey, without exposing server credentials to the client.
+* [Leya - MySQL API](https://github.com/kevgk/Leya) ⭐ 19 | 🐛 3 | 🌐 PHP | 📅 2020-04-30 - by kevgk - Work with MySQL databases in autohotkey, without exposing server credentials to the client.
 
 ### Filesystem
 
@@ -230,7 +230,7 @@ Development state:
 
 ### <a name="scripts-filesystem"></a>Filesystem
 
-* [ALTRun](https://github.com/zhugecaomao/ALTRun) ⭐ 423 | 🐛 14 | 🌐 AutoHotkey | 📅 2026-11-26 - A lightweight, open-source Alfred-style launcher for Windows. For apps, files (with Everything), web searches, calculations, clipboard history and snippets. Written in AutoHotkey v2.
+* [ALTRun](https://github.com/zhugecaomao/ALTRun) ⭐ 426 | 🐛 16 | 🌐 AutoHotkey | 📅 2026-11-28 - A lightweight, open-source Alfred-style launcher for Windows. For apps, files (with Everything), web searches, calculations, clipboard history and snippets. Written in AutoHotkey v2.
 * [Belvedere](https://github.com/adampash/belvedere) ⭐ 172 | 🐛 13 | 🌐 AutoHotkey | 📅 2013-12-01 - sets up rules for taking actions on files (move, copy, delete, etc) based on the name of a file, its extension, size, age, and more. More info [link](http://lifehacker.com/341950/belvedere-automates-your-self-cleaning-pc).
 * [QuickAccessPopup](https://github.com/JnLlnd/QuickAccessPopup) ⭐ 9 | 🐛 29 | 🌐 AutoHotkey | 📅 2026-11-23 - Multi purpose launcher and file switcher. Website [link](https://www.quickaccesspopup.com/).
 * [SpicyKeys](https://github.com/spicykeys/spicykeys.github.io) ⭐ 0 | 🐛 0 | 🌐 HTML | 📅 2024-05-27 - Use hotkeys to open or move/copy selected files in Windows Explorer. Forum thread: [link](https://www.autohotkey.com/boards/viewtopic.php?f=6\&t=97171)
@@ -336,7 +336,7 @@ Development state:
 
 ### Script Recorders and Writers
 
-* [Pulover’s Macro Creator](http://www.macrocreator.com/) - a Free Automation Tool and Script Generator. Recommended for beginners. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=143). GitHub [link](https://github.com/Pulover/PuloversMacroCreator) ⭐ 2,049 | 🐛 85 | 🌐 AutoHotkey | 📅 2022-07-25.
+* [Pulover’s Macro Creator](http://www.macrocreator.com/) - a Free Automation Tool and Script Generator. Recommended for beginners. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=143). GitHub [link](https://github.com/Pulover/PuloversMacroCreator) ⭐ 2,050 | 🐛 85 | 🌐 AutoHotkey | 📅 2022-07-25.
 
 ### Web Syntax Highlighters
 
@@ -396,7 +396,7 @@ Development state:
 
 ### Documentation
 
-* [Official documentation](https://autohotkey.com/docs/AutoHotkey.htm) - Official uptodate AutoHotkey documentation. GitHub [link](https://github.com/Lexikos/AutoHotkey_L-Docs) ⭐ 505 | 🐛 0 | 🌐 AutoHotkey | 📅 2026-11-20.
+* [Official documentation](https://autohotkey.com/docs/AutoHotkey.htm) - Official uptodate AutoHotkey documentation. GitHub [link](https://github.com/Lexikos/AutoHotkey_L-Docs) ⭐ 505 | 🐛 0 | 🌐 AutoHotkey | 📅 2026-11-28.
 
 ### Books
 
@@ -428,4 +428,4 @@ This work is licensed under a [Creative Commons Attribution 4.0 International Li
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._

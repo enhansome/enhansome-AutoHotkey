@@ -372,7 +372,7 @@
                 "open_issues": 3,
                 "owner": "AHK-just-me",
                 "repo": "Class_SQLiteDB",
-                "stars": 110,
+                "stars": 109,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:54:56.890Z"
@@ -435,7 +435,7 @@
                 "open_issues": 3,
                 "owner": "kevgk",
                 "repo": "Leya",
-                "stars": 18,
+                "stars": 19,
                 "topics": [
                   "ahk",
                   "api",
@@ -1292,7 +1292,7 @@
             "open_issues": 0,
             "owner": "rshipp",
             "repo": "ahk-libs",
-            "stars": 163,
+            "stars": 162,
             "topics": [
               "ahk",
               "ahk-library",
@@ -1455,11 +1455,11 @@
                 "id": 670118185,
                 "language": "AutoHotkey",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-26T04:17:12Z",
-                "open_issues": 14,
+                "last_commit": "2026-11-28T07:46:32Z",
+                "open_issues": 16,
                 "owner": "zhugecaomao",
                 "repo": "ALTRun",
-                "stars": 423,
+                "stars": 426,
                 "topics": [
                   "alfred",
                   "app-launcher",
@@ -2190,7 +2190,7 @@
                 "open_issues": 85,
                 "owner": "Pulover",
                 "repo": "PuloversMacroCreator",
-                "stars": 2049,
+                "stars": 2050,
                 "topics": [
                   "ahk",
                   "autohotkey",
@@ -2353,7 +2353,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T01:40:11.963Z",
+    "last_updated": "2026-11-29T00:03:06.309Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome AutoHotkey libraries, library distributions, scripts, tools and resources.",
@@ -2365,7 +2365,7 @@
       "open_issues": 29,
       "owner": "ahkscript",
       "repo": "awesome-AutoHotkey",
-      "stars": 3124,
+      "stars": 3126,
       "topics": []
     },
     "original_repository_sha": "125bf380e1f3f7d47ed6bbc7bcf78226311f29d0",
