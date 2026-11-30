@@ -1455,11 +1455,11 @@
                 "id": 670118185,
                 "language": "AutoHotkey",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T07:46:32Z",
-                "open_issues": 16,
+                "last_commit": "2026-11-29T23:28:01Z",
+                "open_issues": 4,
                 "owner": "zhugecaomao",
                 "repo": "ALTRun",
-                "stars": 426,
+                "stars": 428,
                 "topics": [
                   "alfred",
                   "app-launcher",
@@ -1732,7 +1732,7 @@
                 "id": 1406747979,
                 "language": "AutoHotkey",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T14:45:02Z",
+                "last_commit": "2026-11-29T10:26:55Z",
                 "open_issues": 0,
                 "owner": "ryanduguid",
                 "repo": "au-accounting-hotkeys",
@@ -2353,7 +2353,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T00:03:06.309Z",
+    "last_updated": "2026-11-30T00:49:55.847Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome AutoHotkey libraries, library distributions, scripts, tools and resources.",
