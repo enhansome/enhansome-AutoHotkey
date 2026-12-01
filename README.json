@@ -1455,11 +1455,11 @@
                 "id": 670118185,
                 "language": "AutoHotkey",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-29T23:28:01Z",
-                "open_issues": 4,
+                "last_commit": "2026-12-01T08:36:42Z",
+                "open_issues": 9,
                 "owner": "zhugecaomao",
                 "repo": "ALTRun",
-                "stars": 428,
+                "stars": 437,
                 "topics": [
                   "alfred",
                   "app-launcher",
@@ -1571,7 +1571,7 @@
                 "open_issues": 2,
                 "owner": "marius-sucan",
                 "repo": "KeyPress-OSD",
-                "stars": 418,
+                "stars": 419,
                 "topics": [
                   "ahk",
                   "autohotkey",
@@ -1732,7 +1732,7 @@
                 "id": 1406747979,
                 "language": "AutoHotkey",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T10:26:55Z",
+                "last_commit": "2026-12-01T05:08:24Z",
                 "open_issues": 0,
                 "owner": "ryanduguid",
                 "repo": "au-accounting-hotkeys",
@@ -2353,7 +2353,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T00:49:55.847Z",
+    "last_updated": "2026-12-01T08:44:30.041Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome AutoHotkey libraries, library distributions, scripts, tools and resources.",
