@@ -619,7 +619,7 @@
                     "open_issues": 0,
                     "owner": "Pulover",
                     "repo": "Class_Toolbar",
-                    "stars": 39,
+                    "stars": 40,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T01:54:56.890Z"
@@ -1455,11 +1455,11 @@
                 "id": 670118185,
                 "language": "AutoHotkey",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T08:36:42Z",
-                "open_issues": 9,
+                "last_commit": "2026-12-02T14:35:59Z",
+                "open_issues": 5,
                 "owner": "zhugecaomao",
                 "repo": "ALTRun",
-                "stars": 437,
+                "stars": 446,
                 "topics": [
                   "alfred",
                   "app-launcher",
@@ -1732,7 +1732,7 @@
                 "id": 1406747979,
                 "language": "AutoHotkey",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-01T05:08:24Z",
+                "last_commit": "2026-12-01T21:54:42Z",
                 "open_issues": 0,
                 "owner": "ryanduguid",
                 "repo": "au-accounting-hotkeys",
@@ -1972,7 +1972,7 @@
                 "open_issues": 40,
                 "owner": "phil294",
                 "repo": "AHK_X11",
-                "stars": 1022,
+                "stars": 1023,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:54:56.890Z"
@@ -2353,7 +2353,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T08:44:30.041Z",
+    "last_updated": "2026-12-02T15:18:53.121Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome AutoHotkey libraries, library distributions, scripts, tools and resources.",
@@ -2365,7 +2365,7 @@
       "open_issues": 29,
       "owner": "ahkscript",
       "repo": "awesome-AutoHotkey",
-      "stars": 3126,
+      "stars": 3128,
       "topics": []
     },
     "original_repository_sha": "125bf380e1f3f7d47ed6bbc7bcf78226311f29d0",
